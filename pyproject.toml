@@ -1,0 +1,12 @@
+[project]
+name = "sparseaa"
+version = "0.1.0"
+description = "Sparse Phased Array Optimization Using Deep Learning"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=1.26.0",
+    "torch>=2.0.0",
+    "matplotlib>=3.8.0",
+    "tqdm>=4.66.0",
+]
